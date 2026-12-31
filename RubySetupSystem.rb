@@ -153,8 +153,8 @@ $usePrecompiled = if $options.include?(:precompiled)
                       false
                     end
                   elsif !$stdout.isatty
-                    warning '--[no-]precompiled parameter given and not running in' \
-                              'interactive terminal, disabling precompiled'
+                    warning 'No --[no-]precompiled option given. Disabling precompiled ' \
+                              'packages in non-interactive mode.'
                     false
                   else
                     'ask'
